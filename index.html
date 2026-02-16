@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>党志秀 · 中国书画艺术</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zhi+Mang+Xing&family=Noto+Sans+SC:wght@200;300;400;700&family=Noto+Serif+SC:wght@400;600;700&family=ZCOOL+XiaoWei&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- 水墨装饰背景 -->
+  <div class="ink-bg" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="nav">
+      <a href="#home" class="nav-logo">党志秀</a>
+      <ul class="nav-links">
+        <li><a href="#home">首页</a></li>
+        <li><a href="#works">作品</a></li>
+        <li><a href="#about">关于</a></li>
+        <li><a href="#contact">联系</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="打开菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 首页 / 英雄区：背景图请放在 images/hero/ 下，命名为 hero-1.jpg ~ hero-10.jpg -->
+    <section id="home" class="hero">
+      <div class="hero-bg" id="hero-bg" data-image-dir="images/hero" data-image-count="8" data-image-ext="jpg" aria-hidden="true">
+        <div class="hero-bg-slide"></div>
+        <div class="hero-bg-slide"></div>
+        <div class="hero-bg-slide"></div>
+        <div class="hero-bg-slide"></div>
+        <div class="hero-bg-slide"></div>
+        <div class="hero-bg-slide"></div>
+        <div class="hero-bg-slide"></div>
+        <div class="hero-bg-slide"></div>
+        <div class="hero-bg-slide"></div>
+        <div class="hero-bg-slide"></div>
+      </div>
+      <div class="hero-content">
+        <h1 class="hero-title">党志秀</h1>
+        <p class="hero-desc">以笔墨写意，以心传神。山水、花鸟、书法，承古开今。</p>
+        <a href="#works" class="btn-primary">观其作品</a>
+      </div>
+      <div class="hero-seal">秀</div>
+    </section>
+
+    <!-- 作品展示 -->
+    <section id="works" class="works">
+      <div class="section-inner">
+        <h2 class="section-title">
+          <span class="section-title-en">Works</span>
+          <span class="section-title-cn">作品展示</span>
+        </h2>
+        <div class="filter-tabs">
+          <button class="filter-btn active" data-category="all">全部</button>
+          <button class="filter-btn" data-category="landscape">山水</button>
+          <button class="filter-btn" data-category="flower">花鸟</button>
+          <button class="filter-btn" data-category="calligraphy">书法</button>
+        </div>
+        <!-- 每个分类5个并列展示框。图片请命名为 work-1.jpg～work-15.jpg 放入 images/works/ -->
+        <!-- 山水：work-1～work-5；花鸟：work-6～work-10；书法：work-11～work-15 -->
+        <div class="gallery">
+          <!-- 山水 5个 -->
+          <article class="gallery-item" data-category="landscape">
+            <div class="gallery-frame">
+              <img class="gallery-img" src="images/works/work-1.jpg" alt="春山烟雨">
+              <div class="gallery-overlay">
+                <h3>春山烟雨</h3>
+                <p>设色纸本 · 2023</p>
+              </div>
+            </div>
+          </article>
+          <article class="gallery-item" data-category="landscape">
+            <div class="gallery-frame">
+              <img class="gallery-img" src="images/works/work-2.jpg" alt="江帆远影">
+              <div class="gallery-overlay">
+                <h3>江帆远影</h3>
+                <p>水墨纸本 · 2022</p>
+              </div>
+            </div>
+          </article>
+          <article class="gallery-item" data-category="landscape">
+            <div class="gallery-frame">
+              <img class="gallery-img" src="images/works/work-3.jpg" alt="山水作品三">
+              <div class="gallery-overlay">
+                <h3>山水作品三</h3>
+                <p>设色纸本 · 2023</p>
+              </div>
+            </div>
+          </article>
+          <article class="gallery-item" data-category="landscape">
+            <div class="gallery-frame">
+              <img class="gallery-img" src="images/works/work-4.jpg" alt="山水作品四">
+              <div class="gallery-overlay">
+                <h3>山水作品四</h3>
+                <p>水墨纸本 · 2022</p>
+              </div>
+            </div>
+          </article>
+          <article class="gallery-item" data-category="landscape">
+            <div class="gallery-frame">
+              <img class="gallery-img" src="images/works/work-5.jpg" alt="山水作品五">
+              <div class="gallery-overlay">
+                <h3>山水作品五</h3>
+                <p>设色纸本 · 2023</p>
+              </div>
+            </div>
+          </article>
+          <!-- 花鸟 5个 -->
+          <article class="gallery-item" data-category="flower">
+            <div class="gallery-frame">
+              <img class="gallery-img" src="images/works/work-6.jpg" alt="墨竹图">
+              <div class="gallery-overlay">
+                <h3>墨竹图</h3>
+                <p>水墨纸本 · 2023</p>
+              </div>
+            </div>
+          </article>
+          <article class="gallery-item" data-category="flower">
+            <div class="gallery-frame">
+              <img class="gallery-img" src="images/works/work-7.jpg" alt="荷塘清趣">
+              <div class="gallery-overlay">
+                <h3>荷塘清趣</h3>
+                <p>设色纸本 · 2022</p>
+              </div>
+            </div>
+          </article>
+          <article class="gallery-item" data-category="flower">
+            <div class="gallery-frame">
+              <img class="gallery-img" src="images/works/work-8.jpg" alt="花鸟作品三">
+              <div class="gallery-overlay">
+                <h3>花鸟作品三</h3>
+                <p>水墨纸本 · 2023</p>
+              </div>
+            </div>
+          </article>
+          <article class="gallery-item" data-category="flower">
+            <div class="gallery-frame">
+              <img class="gallery-img" src="images/works/work-9.jpg" alt="花鸟作品四">
+              <div class="gallery-overlay">
+                <h3>花鸟作品四</h3>
+                <p>设色纸本 · 2022</p>
+              </div>
+            </div>
+          </article>
+          <article class="gallery-item" data-category="flower">
+            <div class="gallery-frame">
+              <img class="gallery-img" src="images/works/work-10.jpg" alt="花鸟作品五">
+              <div class="gallery-overlay">
+                <h3>花鸟作品五</h3>
+                <p>水墨纸本 · 2023</p>
+              </div>
+            </div>
+          </article>
+          <!-- 书法 5个 -->
+          <article class="gallery-item" data-category="calligraphy">
+            <div class="gallery-frame">
+              <img class="gallery-img" src="images/works/work-11.jpg" alt="心经">
+              <div class="gallery-overlay">
+                <h3>心经</h3>
+                <p>小楷 · 2023</p>
+              </div>
+            </div>
+          </article>
+          <article class="gallery-item" data-category="calligraphy">
+            <div class="gallery-frame">
+              <img class="gallery-img" src="images/works/work-12.jpg" alt="行书条幅">
+              <div class="gallery-overlay">
+                <h3>行书条幅</h3>
+                <p>行书 · 2022</p>
+              </div>
+            </div>
+          </article>
+          <article class="gallery-item" data-category="calligraphy">
+            <div class="gallery-frame">
+              <img class="gallery-img" src="images/works/work-13.jpg" alt="书法作品三">
+              <div class="gallery-overlay">
+                <h3>书法作品三</h3>
+                <p>小楷 · 2023</p>
+              </div>
+            </div>
+          </article>
+          <article class="gallery-item" data-category="calligraphy">
+            <div class="gallery-frame">
+              <img class="gallery-img" src="images/works/work-14.jpg" alt="书法作品四">
+              <div class="gallery-overlay">
+                <h3>书法作品四</h3>
+                <p>行书 · 2022</p>
+              </div>
+            </div>
+          </article>
+          <article class="gallery-item" data-category="calligraphy">
+            <div class="gallery-frame">
+              <img class="gallery-img" src="images/works/work-15.jpg" alt="书法作品五">
+              <div class="gallery-overlay">
+                <h3>书法作品五</h3>
+                <p>小楷 · 2023</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 关于大师 -->
+    <section id="about" class="about">
+      <div class="section-inner about-inner">
+        <div class="about-content">
+          <h2 class="section-title">
+            <span class="section-title-en">About</span>
+            <span class="section-title-cn">关于大师</span>
+          </h2>
+          <p class="about-text">
+            林墨轩，当代书画家，幼承家学，习书作画四十余载。师法宋元山水、明清写意，兼修二王、颜柳楷行，以古为徒，以自然为师。
+          </p>
+          <p class="about-text">
+            作品多次入选中国美协、书协展览，并被多家美术馆及私人藏家收藏。主张「笔墨当随时代」，在传承中求变，在写意中见真。
+          </p>
+          <ul class="about-honors">
+            <li>中国美术家协会会员</li>
+            <li>中国书法家协会会员</li>
+            <li>省书画院特聘画师</li>
+          </ul>
+        </div>
+        <div class="about-visual">
+          <div class="about-portrait placeholder"></div>
+          <div class="about-seal">林</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 联系 -->
+    <section id="contact" class="contact">
+      <div class="section-inner">
+        <h2 class="section-title">
+          <span class="section-title-en">Contact</span>
+          <span class="section-title-cn">联系</span>
+        </h2>
+        <p class="contact-desc">展览合作、作品收藏、教学交流，欢迎来信。</p>
+        <div class="contact-info">
+          <a href="mailto:linmoxuan@example.com" class="contact-link">linmoxuan@example.com</a>
+          <p class="contact-addr">工作室：中国 · 杭州</p>
+        </div>
+        <footer class="site-footer">
+          <p>© 林墨轩 中国书画艺术 · 本网站仅供作品展示</p>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- 灯箱（点击作品大图） -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" aria-label="关闭">×</button>
+    <div class="lightbox-content">
+      <div class="lightbox-img"></div>
+      <div class="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
